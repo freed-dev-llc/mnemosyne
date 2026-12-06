@@ -5,6 +5,8 @@
 !/knowledge/.gitkeep
 
 # Local coding-agent workflow: kept on disk for local use, never part of the repo.
+# Local overlay docs (e.g. real infrastructure state behind the sanitized templates)
+*.local.md
 /.claude/
 /CLAUDE.md
 /AGENTS.md
